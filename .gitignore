@@ -71,3 +71,4 @@ venv.bak/
 # Project-specific local databases/data directories
 backend/data/products_db.json
 backend/data/*.json
+Doc.md
