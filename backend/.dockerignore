@@ -1,0 +1,26 @@
+# Ignore virtual environments
+venv/
+.venv/
+env/
+
+# Ignore Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore database data
+data/products_db.json
+data/*.json
+
+# Ignore testing and tools configuration
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ignore git
+.git
+.gitignore
+
+# Ignore Docker resources in build context
+Dockerfile
+docker-compose.yml

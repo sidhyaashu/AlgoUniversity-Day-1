@@ -1,0 +1,21 @@
+# Ignore node modules and build output
+node_modules
+.next
+out
+build
+
+# Ignore debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore environment variables
+.env
+.env.local
+
+# Ignore git
+.git
+.gitignore
+
+# Ignore Docker configuration in context
+Dockerfile
